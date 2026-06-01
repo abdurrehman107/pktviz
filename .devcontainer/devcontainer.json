@@ -5,7 +5,7 @@
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
 	"image": "mcr.microsoft.com/devcontainers/go:1-1.24-bookworm",
 	"features": {
-		"ghcr.io/thediveo/devcontainer-features/go-ebpf:0": {}
+		"ghcr.io/thediveo/devcontainer-features/go-ebpf:1": {}
 	},
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
